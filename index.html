@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DOPAMINE — Founding Builders</title>
+<meta name="description" content="The next generation of casino games won't be built by casinos. They'll be built by you. Join the waitlist.">
+<meta property="og:title" content="DOPAMINE — Founding Builders">
+<meta property="og:description" content="The next generation of casino games won't be built by casinos. They'll be built by you.">
+<meta property="og:image" content="https://v3b.fal.media/files/b/0ab44820/n0K8BZuXAGsFgh7vKJC46_09cd107d7e8c47908c8188ba0614796c.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0B'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23BFFF2E'/%3E%3C/svg%3E">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%}
+body{background:#0A0A0B;color:#F4F3F0;overflow:hidden;
+  font-family:-apple-system,BlinkMacSystemFont,"SF Pro Display","Helvetica Neue",Helvetica,Arial,sans-serif;
+  display:flex;align-items:center;justify-content:center;min-height:100dvh;position:relative}
+.glow{position:fixed;inset:-20%;pointer-events:none;background:
+  radial-gradient(42% 34% at 50% 38%, rgba(191,255,46,.10), transparent 70%),
+  radial-gradient(30% 24% at 78% 80%, rgba(191,255,46,.05), transparent 70%);
+  animation:drift 14s ease-in-out infinite alternate}
+.grain{position:fixed;inset:0;opacity:.05;mix-blend-mode:overlay;pointer-events:none;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)' opacity='0.6'/%3E%3C/svg%3E")}
+.center{position:relative;z-index:2;display:flex;flex-direction:column;align-items:center;text-align:center;
+  padding:48px 24px 110px;max-width:860px}
+.wordmark{display:flex;align-items:center;gap:.14em;font-weight:800;font-size:clamp(44px,9vw,92px);letter-spacing:.04em;line-height:1}
+.letter{display:inline-block;animation:rise .7s cubic-bezier(.16,1,.3,1) both}
+.dotwrap{position:relative;width:.72em;height:.72em;display:inline-block}
+.dot{position:absolute;inset:0;border-radius:50%;background:#BFFF2E;box-shadow:0 0 .45em rgba(191,255,46,.55);animation:pulse 2.4s ease-in-out infinite}
+.ring{position:absolute;inset:0;border-radius:50%;border:2px solid #BFFF2E;opacity:0;animation:ringx 2.4s ease-out infinite}
+.ring.r2{animation-delay:1.2s}
+h1{margin-top:34px;font-weight:750;font-size:clamp(22px,3.4vw,38px);letter-spacing:-.025em;line-height:1.3}
+h1 span{display:block;animation:rise .7s cubic-bezier(.16,1,.3,1) both}
+.sub{margin-top:14px;font-size:clamp(18px,2.4vw,26px);color:#8A8A85;font-weight:600;animation:rise .7s cubic-bezier(.16,1,.3,1) both;animation-delay:.78s}
+.sub em{color:#BFFF2E;font-style:normal}
+form{margin-top:40px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center;animation:rise .7s cubic-bezier(.16,1,.3,1) both;animation-delay:.95s}
+input[type=email]{width:min(340px,76vw);padding:16px 20px;border-radius:14px;font-size:17px;color:#F4F3F0;
+  background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.16);outline:none;transition:.2s}
+input::placeholder{color:#5A5A56}
+input:focus{border-color:rgba(191,255,46,.6);box-shadow:0 0 0 3px rgba(191,255,46,.12)}
+button{display:inline-flex;align-items:center;gap:10px;padding:16px 26px;border-radius:14px;border:0;
+  background:#BFFF2E;color:#0A0A0B;font-weight:800;font-size:17px;cursor:pointer;
+  box-shadow:0 0 34px rgba(191,255,46,.25);transition:transform .15s, box-shadow .2s;font-family:inherit}
+button:hover{transform:translateY(-1px);box-shadow:0 0 48px rgba(191,255,46,.4)}
+button:hover .arr{transform:translateX(4px)}
+button:disabled{opacity:.7;cursor:default}
+.arr{display:inline-block;transition:transform .2s}
+.done{margin-top:40px;display:none;align-items:center;gap:12px;padding:16px 26px;border-radius:14px;
+  border:1.5px solid #BFFF2E;color:#BFFF2E;font-size:18px;font-weight:700;background:rgba(191,255,46,.08);
+  animation:rise .5s cubic-bezier(.16,1,.3,1) both}
+.err{display:none;margin-top:12px;color:#FF7A6B;font-size:14.5px}
+.legal{margin-top:46px;color:#5A5A56;font-size:13.5px;animation:rise .7s both;animation-delay:1.1s}
+.marquee{position:fixed;left:0;right:0;bottom:0;padding:14px 0;border-top:1px solid rgba(255,255,255,.07);
+  overflow:hidden;background:rgba(10,10,11,.6);backdrop-filter:blur(8px)}
+.track{display:flex;white-space:nowrap;animation:marq 26s linear infinite;color:#5A5A56;font-size:12.5px;font-weight:700;letter-spacing:.22em}
+@keyframes rise{from{transform:translateY(22px);opacity:0}to{transform:translateY(0);opacity:1}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.07)}}
+@keyframes ringx{0%{transform:scale(1);opacity:.55}100%{transform:scale(2.1);opacity:0}}
+@keyframes drift{from{transform:translate3d(-1.5%,-1%,0)}to{transform:translate3d(1.5%,1.5%,0)}}
+@keyframes marq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@media (prefers-reduced-motion:reduce){.letter,h1 span,.sub,form,.legal,.done,.dot,.ring,.glow,.track{animation:none}.ring{display:none}}
+</style>
+</head>
+<body>
+<div class="glow"></div><div class="grain"></div>
+<main class="center">
+  <div class="wordmark" aria-label="DOPAMINE">
+    <span class="letter" style="animation-delay:.08s">D</span>
+    <span class="dotwrap"><span class="ring"></span><span class="ring r2"></span><span class="dot"></span></span>
+    <span class="letter" style="animation-delay:.18s">P</span>
+    <span class="letter" style="animation-delay:.23s">A</span>
+    <span class="letter" style="animation-delay:.28s">M</span>
+    <span class="letter" style="animation-delay:.33s">I</span>
+    <span class="letter" style="animation-delay:.38s">N</span>
+    <span class="letter" style="animation-delay:.43s">E</span>
+  </div>
+  <h1>
+    <span style="animation-delay:.5s">The next generation of casino games</span>
+    <span style="animation-delay:.62s">won&rsquo;t be built by casinos.</span>
+  </h1>
+  <p class="sub">They&rsquo;ll be built by <em>you</em>.</p>
+  <form id="f">
+    <input id="email" type="email" required placeholder="you@email.com" autocomplete="email">
+    <button id="btn" type="submit"><span id="btnTxt">Join the waitlist</span><span class="arr">&rarr;</span></button>
+  </form>
+  <div class="done" id="done"><span>&#10003;</span>&nbsp;You&rsquo;re in &mdash; welcome, founding builder.</div>
+  <p class="err" id="err">Enter a valid email to claim your spot.</p>
+  <p class="legal">Platform in development &middot; Eligible adults only &middot; Subject to applicable regulations</p>
+</main>
+<div class="marquee"><div class="track">
+  <span>NO PREDEFINED WORLDS &nbsp;&bull;&nbsp; NO PREDEFINED MECHANICS &nbsp;&bull;&nbsp; REAL STAKES &nbsp;&bull;&nbsp; BUILT BY CREATORS &nbsp;&bull;&nbsp; POWERED BY AI &nbsp;&bull;&nbsp;&nbsp;</span>
+  <span>NO PREDEFINED WORLDS &nbsp;&bull;&nbsp; NO PREDEFINED MECHANICS &nbsp;&bull;&nbsp; REAL STAKES &nbsp;&bull;&nbsp; BUILT BY CREATORS &nbsp;&bull;&nbsp; POWERED BY AI &nbsp;&bull;&nbsp;&nbsp;</span>
+</div></div>
+<script>
+const f=document.getElementById('f'),e=document.getElementById('email'),b=document.getElementById('btn'),
+t=document.getElementById('btnTxt'),d=document.getElementById('done'),x=document.getElementById('err');
+f.addEventListener('submit',async ev=>{
+  ev.preventDefault();
+  const v=e.value.trim();
+  if(!/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)){x.style.display='block';return}
+  x.style.display='none';b.disabled=true;t.textContent='Joining…';
+  try{
+    const r=await fetch('https://formsubmit.co/ajax/sachmoneyys@gmail.com',{
+      method:'POST',headers:{'Content-Type':'application/json','Accept':'application/json'},
+      body:JSON.stringify({email:v,_subject:'DOPAMINE waitlist — new founding builder',_template:'table',_captcha:'false'})
+    });
+    if(!r.ok) throw 0;
+    f.style.display='none';d.style.display='inline-flex';
+  }catch(_){x.textContent='Something went wrong — try again.';x.style.display='block';b.disabled=false;t.textContent='Join the waitlist'}
+});
+</script>
+</body>
+</html>
