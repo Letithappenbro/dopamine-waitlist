@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>DOPAMINE — Founding Builders</title>
-<meta name="description" content="The next generation of casino games won't be built by casinos. They'll be built by you. Join the waitlist.">
-<meta property="og:title" content="DOPAMINE — Founding Builders">
-<meta property="og:description" content="The next generation of casino games won't be built by casinos. They'll be built by you.">
+<title>DOPAMINE — Waitlist</title>
+<meta name="description" content="DOPAMINE. Join the waitlist.">
+<meta property="og:title" content="DOPAMINE — Waitlist">
+<meta property="og:description" content="Join the waitlist.">
 <meta property="og:image" content="https://v3b.fal.media/files/b/0ab44820/n0K8BZuXAGsFgh7vKJC46_09cd107d7e8c47908c8188ba0614796c.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230A0A0B'/%3E%3Ccircle cx='32' cy='32' r='14' fill='%23BFFF2E'/%3E%3C/svg%3E">
@@ -30,11 +30,7 @@ body{background:#0A0A0B;color:#F4F3F0;overflow:hidden;
 .dot{position:absolute;inset:0;border-radius:50%;background:#BFFF2E;box-shadow:0 0 .45em rgba(191,255,46,.55);animation:pulse 2.4s ease-in-out infinite}
 .ring{position:absolute;inset:0;border-radius:50%;border:2px solid #BFFF2E;opacity:0;animation:ringx 2.4s ease-out infinite}
 .ring.r2{animation-delay:1.2s}
-h1{margin-top:34px;font-weight:750;font-size:clamp(22px,3.4vw,38px);letter-spacing:-.025em;line-height:1.3}
-h1 span{display:block;animation:rise .7s cubic-bezier(.16,1,.3,1) both}
-.sub{margin-top:14px;font-size:clamp(18px,2.4vw,26px);color:#8A8A85;font-weight:600;animation:rise .7s cubic-bezier(.16,1,.3,1) both;animation-delay:.78s}
-.sub em{color:#BFFF2E;font-style:normal}
-form{margin-top:40px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center;animation:rise .7s cubic-bezier(.16,1,.3,1) both;animation-delay:.95s}
+form{margin-top:56px;display:flex;gap:12px;flex-wrap:wrap;justify-content:center;animation:rise .7s cubic-bezier(.16,1,.3,1) both;animation-delay:.95s}
 input[type=email]{width:min(340px,76vw);padding:16px 20px;border-radius:14px;font-size:17px;color:#F4F3F0;
   background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.16);outline:none;transition:.2s}
 input::placeholder{color:#5A5A56}
@@ -55,7 +51,7 @@ button:disabled{opacity:.7;cursor:default}
 @keyframes ringx{0%{transform:scale(1);opacity:.55}100%{transform:scale(2.1);opacity:0}}
 @keyframes drift{from{transform:translate3d(-1.5%,-1%,0)}to{transform:translate3d(1.5%,1.5%,0)}}
 }
-@media (prefers-reduced-motion:reduce){.letter,h1 span,.sub,form,.done,.dot,.ring,.glow,.ring{display:none}}
+@media (prefers-reduced-motion:reduce){.letter,form,.done,.dot,.ring,.glow,.ring{display:none}}
 </style>
 </head>
 <body>
@@ -71,11 +67,6 @@ button:disabled{opacity:.7;cursor:default}
     <span class="letter" style="animation-delay:.38s">N</span>
     <span class="letter" style="animation-delay:.43s">E</span>
   </div>
-  <h1>
-    <span style="animation-delay:.5s">The next generation of casino games</span>
-    <span style="animation-delay:.62s">won&rsquo;t be built by casinos.</span>
-  </h1>
-  <p class="sub">They&rsquo;ll be built by <em>you</em>.</p>
   <form id="f">
     <input id="email" type="email" required placeholder="you@email.com" autocomplete="email">
     <button id="btn" type="submit"><span id="btnTxt">Join the waitlist</span><span class="arr">&rarr;</span></button>
